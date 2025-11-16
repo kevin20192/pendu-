@@ -1,0 +1,21 @@
+E:\Youtube\Visual Studio\Pendu\Pendu\bin\Debug\Pendu.exe.config
+E:\Youtube\Visual Studio\Pendu\Pendu\bin\Debug\Pendu.exe
+E:\Youtube\Visual Studio\Pendu\Pendu\bin\Debug\Pendu.pdb
+E:\Youtube\Visual Studio\Pendu\Pendu\obj\Debug\Pendu.csprojAssemblyReference.cache
+E:\Youtube\Visual Studio\Pendu\Pendu\obj\Debug\Pendu.csproj.CoreCompileInputs.cache
+E:\Youtube\Visual Studio\Pendu\Pendu\obj\Debug\Pendu.exe
+E:\Youtube\Visual Studio\Pendu\Pendu\obj\Debug\Pendu.pdb
+C:\Users\HYTE Y40\Downloads\Hangman.NET-master\Hangman.NET-master\Pendu\bin\Debug\Pendu.exe.config
+C:\Users\HYTE Y40\Downloads\Hangman.NET-master\Hangman.NET-master\Pendu\bin\Debug\Pendu.exe
+C:\Users\HYTE Y40\Downloads\Hangman.NET-master\Hangman.NET-master\Pendu\bin\Debug\Pendu.pdb
+C:\Users\HYTE Y40\Downloads\Hangman.NET-master\Hangman.NET-master\Pendu\obj\Debug\Pendu.csproj.AssemblyReference.cache
+C:\Users\HYTE Y40\Downloads\Hangman.NET-master\Hangman.NET-master\Pendu\obj\Debug\Pendu.csproj.CoreCompileInputs.cache
+C:\Users\HYTE Y40\Downloads\Hangman.NET-master\Hangman.NET-master\Pendu\obj\Debug\Pendu.exe
+C:\Users\HYTE Y40\Downloads\Hangman.NET-master\Hangman.NET-master\Pendu\obj\Debug\Pendu.pdb
+C:\Users\HYTE Y40\Downloads\Hangman.NET-master\pendu. kevin\Pendu\bin\Debug\Pendu.exe.config
+C:\Users\HYTE Y40\Downloads\Hangman.NET-master\pendu. kevin\Pendu\bin\Debug\Pendu.exe
+C:\Users\HYTE Y40\Downloads\Hangman.NET-master\pendu. kevin\Pendu\bin\Debug\Pendu.pdb
+C:\Users\HYTE Y40\Downloads\Hangman.NET-master\pendu. kevin\Pendu\obj\Debug\Pendu.csproj.AssemblyReference.cache
+C:\Users\HYTE Y40\Downloads\Hangman.NET-master\pendu. kevin\Pendu\obj\Debug\Pendu.csproj.CoreCompileInputs.cache
+C:\Users\HYTE Y40\Downloads\Hangman.NET-master\pendu. kevin\Pendu\obj\Debug\Pendu.exe
+C:\Users\HYTE Y40\Downloads\Hangman.NET-master\pendu. kevin\Pendu\obj\Debug\Pendu.pdb
